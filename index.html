@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nabiil Fawaaz Bassalamah — Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-dots"></div>
+<div class="bg-blob b1"></div>
+<div class="bg-blob b2"></div>
+<div class="bg-blob b3"></div>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">Nabiil<span>.</span></div>
+    <div class="nav-links">
+      <a href="#about" class="nav-pill" data-target="about">Tentang</a>
+      <a href="#skills" class="nav-pill" data-target="skills">Skill</a>
+      <a href="#projects" class="nav-pill" data-target="projects">Proyek</a>
+      <a href="#education" class="nav-pill" data-target="education">Sekolah</a>
+      <a href="#cv" class="nav-pill" data-target="cv">CV</a>
+      <a href="#contact" class="nav-pill nav-cta" data-target="contact">Kontak</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="sticker sticker-yellow float">✦ RPL Student</div>
+      <h1>Halo, saya <span class="pop">Nabiil</span> <span class="wave">👋</span></h1>
+      <p class="lead">Suka bikin tampilan web yang lucu tapi tetap kece — dari sketsa <b>Figma</b> sampai jadi kode <b>HTML, CSS &amp; JavaScript</b> yang jalan beneran.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-pink" id="btnProjects">Lihat Proyek 🚀</a>
+        <a href="#cv" class="btn btn-outline">Unduh CV 📄</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="photo-frame">
+        <!-- EDIT: ganti "foto-kamu.jpg" dengan nama file foto kamu (taruh di folder yang sama dengan index.html) -->
+        <img src="foto-kamu.jpg" alt="Foto Nabiil Fawaaz Bassalamah" id="profilePhoto"
+             onload="this.style.display='block'; document.getElementById('photoPlaceholder').style.display='none';"
+             onerror="this.style.display='none'; document.getElementById('photoPlaceholder').style.display='flex';">
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <span>📷</span>
+          <p>Taruh foto<br>kamu di sini</p>
+        </div>
+        <div class="frame-tag">Nabiil ✦</div>
+      </div>
+
+      <div class="robot" id="robot">
+        <div class="robot-antenna"></div>
+        <div class="robot-head">
+          <div class="robot-eye left"></div>
+          <div class="robot-eye right"></div>
+          <div class="robot-mouth"></div>
+        </div>
+        <div class="robot-body">
+          <div class="robot-screen">&lt;/&gt;</div>
+        </div>
+        <div class="robot-arm left"></div>
+        <div class="robot-arm right"></div>
+      </div>
+      <div class="sticker sticker-blue float delay1">HTML</div>
+      <div class="sticker sticker-green float delay2">CSS</div>
+      <div class="sticker sticker-purple float delay3">JS</div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="panel">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">TENTANG</span></div>
+    <div class="about-grid">
+      <div class="card card-white-alt">
+        <!-- EDIT: ganti dengan cerita kamu -->
+        <p><b>Nabiil Fawaaz Bassalamah</b>, siswa jurusan Rekayasa Perangkat Lunak (RPL) yang suka ngoprek tampilan web.</p>
+        <p>Proses favorit saya: rancang dulu di <b>Figma</b>, baru dibangun jadi web sungguhan pakai <b>HTML, CSS, JavaScript</b>. Suka desain yang playful tapi tetap rapi kodenya.</p>
+      </div>
+      <div class="stat-stack">
+        <div class="stat-chip chip-pink">Jurusan <b>RPL</b></div>
+        <div class="stat-chip chip-blue">Fokus <b>Front-End</b></div>
+        <div class="stat-chip chip-yellow">Tools <b>Figma → Code</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="panel panel-alt">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">SKILL & TOOLS</span></div>
+    <div class="skill-grid">
+      <div class="skill-sticker rot-1">
+        <div class="skill-emoji">🧱</div>
+        <div class="skill-name">HTML</div>
+        <div class="skill-desc">struktur halaman</div>
+      </div>
+      <div class="skill-sticker rot-2">
+        <div class="skill-emoji">🎨</div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-desc">gaya & tata letak</div>
+      </div>
+      <div class="skill-sticker rot-3">
+        <div class="skill-emoji">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc">interaktivitas</div>
+      </div>
+      <div class="skill-sticker rot-4">
+        <div class="skill-emoji">🖌️</div>
+        <div class="skill-name">Figma</div>
+        <div class="skill-desc">desain UI/UX</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="panel">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">PROYEK</span></div>
+    <!-- EDIT: ganti 3 kartu di bawah dengan proyek asli kamu -->
+    <div class="proj-grid">
+      <div class="proj-card">
+        <div class="proj-corner">01</div>
+        <h3>Nama Proyek 1</h3>
+        <p>Ceritakan masalah yang diselesaikan dan peran kamu di proyek ini.</p>
+        <div class="proj-tags"><span class="mini-chip">HTML</span><span class="mini-chip">CSS</span><span class="mini-chip">JS</span></div>
+        <a href="#" class="link-arrow">Lihat detail →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-corner">02</div>
+        <h3>Nama Proyek 2</h3>
+        <p>Ceritakan masalah yang diselesaikan dan peran kamu di proyek ini.</p>
+        <div class="proj-tags"><span class="mini-chip">Figma</span><span class="mini-chip">UI/UX</span></div>
+        <a href="#" class="link-arrow">Lihat detail →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-corner">03</div>
+        <h3>Nama Proyek 3</h3>
+        <p>Ceritakan masalah yang diselesaikan dan peran kamu di proyek ini.</p>
+        <div class="proj-tags"><span class="mini-chip">HTML</span><span class="mini-chip">CSS</span></div>
+        <a href="#" class="link-arrow">Lihat detail →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="panel panel-alt">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">PENDIDIKAN</span></div>
+    <!-- EDIT: sesuaikan nama sekolah dan tahun -->
+    <div class="bubble-card">
+      <div class="bubble-tail"></div>
+      <div class="bubble-date">2023 — Sekarang</div>
+      <h3>Sekolah Menengah Kejuruan — Jurusan RPL</h3>
+      <p>Rekayasa Perangkat Lunak. Belajar dasar pemrograman, pengembangan web, basis data, dan desain antarmuka.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CV ================= -->
+<section id="cv" class="panel">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">CURRICULUM VITAE</span></div>
+    <div class="cv-toolbar">
+      <p>Taruh file CV kamu (PDF) di folder yang sama dengan nama <b>cv-nabiil.pdf</b>, tombol di bawah otomatis akan mengunduhnya.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <!-- EDIT: ganti "cv-nabiil.pdf" kalau nama file CV kamu beda -->
+        <a href="cv-nabiil.pdf" download class="btn btn-pink" id="btnDownloadCV">⇩ Unduh CV (PDF)</a>
+        <button class="btn btn-outline" id="btnPrint">🖨️ Cetak versi ini</button>
+      </div>
+    </div>
+
+    <div id="cv-print-area">
+      <div class="cv-page">
+        <div class="cv-side">
+          <h2>Nabiil Fawaaz<br>Bassalamah</h2>
+          <div class="cv-role">Siswa RPL · Front-End Enthusiast</div>
+
+          <div class="cv-block">
+            <h4>Kontak</h4>
+            <!-- EDIT: isi kontak asli kamu -->
+            <p>Email: nama@email.com<br>
+            WhatsApp: 08xx-xxxx-xxxx<br>
+            GitHub: github.com/username<br>
+            Instagram: @username</p>
+          </div>
+
+          <div class="cv-block">
+            <h4>Keahlian</h4>
+            <div class="cv-skill-row"><span>HTML</span><span>●●●●○</span></div>
+            <div class="cv-skill-row"><span>CSS</span><span>●●●●○</span></div>
+            <div class="cv-skill-row"><span>JavaScript</span><span>●●●○○</span></div>
+            <div class="cv-skill-row"><span>Figma</span><span>●●●●○</span></div>
+          </div>
+
+          <div class="cv-block">
+            <h4>Bahasa</h4>
+            <p>Indonesia (aktif)<br>Inggris (dasar)</p>
+          </div>
+        </div>
+
+        <div class="cv-main">
+          <h3 class="cv-h">Ringkasan</h3>
+          <!-- EDIT: ringkasan profil kamu -->
+          <p>Siswa jurusan Rekayasa Perangkat Lunak dengan ketertarikan pada pengembangan front-end dan desain antarmuka. Terbiasa merancang tampilan di Figma dan mengimplementasikannya menjadi halaman web menggunakan HTML, CSS, dan JavaScript.</p>
+
+          <h3 class="cv-h">Pendidikan</h3>
+          <div class="cv-exp-item">
+            <div class="row"><span>SMK — Jurusan RPL</span><span>2023 – Sekarang</span></div>
+            <div class="sub">Rekayasa Perangkat Lunak</div>
+            <ul>
+              <li>Dasar pemrograman dan pengembangan web</li>
+              <li>Praktik desain antarmuka dan basis data</li>
+            </ul>
+          </div>
+
+          <h3 class="cv-h">Proyek</h3>
+          <!-- EDIT: samakan dengan bagian Proyek di atas -->
+          <div class="cv-exp-item">
+            <div class="row"><span>Nama Proyek 1</span><span></span></div>
+            <div class="sub">HTML · CSS · JavaScript</div>
+            <ul><li>Deskripsi singkat kontribusi dan hasil proyek</li></ul>
+          </div>
+          <div class="cv-exp-item">
+            <div class="row"><span>Nama Proyek 2</span><span></span></div>
+            <div class="sub">Figma · UI/UX</div>
+            <ul><li>Deskripsi singkat kontribusi dan hasil proyek</li></ul>
+          </div>
+
+          <h3 class="cv-h">Sertifikat / Pencapaian</h3>
+          <!-- EDIT: isi kalau ada -->
+          <p>—</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="panel panel-alt">
+  <div class="panel-inner">
+    <div class="tag-title"><span class="badge">KONTAK</span></div>
+    <!-- EDIT: ganti dengan kontak asli kamu -->
+    <div class="contact-grid">
+      <a href="#" class="contact-sticker c1"><span>📧</span>isi-email@kamu.com</a>
+      <a href="#" class="contact-sticker c2"><span>💬</span>08xx-xxxx-xxxx</a>
+      <a href="#" class="contact-sticker c3"><span>🐙</span>github.com/username</a>
+      <a href="#" class="contact-sticker c4"><span>📸</span>@username</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nabiil Fawaaz Bassalamah — dibuat pakai HTML, CSS &amp; JavaScript ✦</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
